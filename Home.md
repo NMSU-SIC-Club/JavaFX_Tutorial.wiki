@@ -1,4 +1,4 @@
-#Welcome to the SiC JavaFX Tutorial wiki!
+# Welcome to the SiC JavaFX Tutorial wiki!
 
 This wiki serves as the tutorial for using JavaFX to create easily maintainable desktop applications.
 
