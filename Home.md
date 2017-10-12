@@ -11,7 +11,7 @@ Throughout this tutorial, you'll become familiar with the following Java and Jav
 * [Spring Framework][6]
 
 The less familiar you are with these tools, the more you'll learn!
-To begin, we recommend a quick guide to the Gradle build tool.
+If you are using Eclipse, see [Eclipse Setup](../Eclipse-Setup) for more details
 
 [1]: http://docs.oracle.com/javase/8/javase-clienttechnologies.htm
 [2]: https://gradle.org/
